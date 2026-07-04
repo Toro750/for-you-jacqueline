@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Jacqueline</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="cursor-glow"></div>
+    <div id="cursor-dot"></div>
+
+    <div id="loading-screen">
+        <div class="loading-content">
+            <svg class="loading-bunny" viewBox="0 0 100 100">
+                <path d="M50,80 C30,80 20,60 20,40 C20,30 25,10 35,10 C40,10 45,20 50,25 C55,20 60,10 65,10 C75,10 80,30 80,40 C80,60 70,80 50,80 Z" fill="var(--soft-pink)"/>
+                <circle cx="40" cy="45" r="3" fill="#fff"/>
+                <circle cx="60" cy="45" r="3" fill="#fff"/>
+            </svg>
+            <p>Gathering the stars for you...</p>
+        </div>
+    </div>
+
+    <canvas id="bg-canvas"></canvas>
+
+    <main id="storybook">
+        
+        <section id="landing" class="scene">
+            <div class="moon-container">
+                <div class="large-moon"></div>
+                <svg class="silhouette-bunny" viewBox="0 0 100 100">
+                    <path d="M40,80 Q40,60 30,50 Q20,30 35,20 Q45,35 50,40 Q55,35 65,20 Q80,30 70,50 Q60,60 60,80 Z" fill="rgba(255,255,255,0.8)"/>
+                </svg>
+            </div>
+            <div class="landing-text glass-panel fade-in">
+                <p class="intro-quote">"Some people arrive quietly...</p>
+                <p class="intro-quote delay-1">and somehow become the safest place in your life.</p>
+                <p class="intro-quote delay-2">Thank you, Jacqueline."</p>
+                <button id="open-heart-btn" class="luxury-btn delay-3">Open My Heart</button>
+            </div>
+        </section>
+
+        <section id="who-she-is" class="scene hidden">
+            <div class="content-wrapper glass-panel fade-in">
+                <h2>The Rarest Soul</h2>
+                <p class="emotional-text">
+                    You possess a kindness that is breathtakingly rare. In a world that often moves too fast, you have always offered a gentle stillness. You care with a depth that heals, and you stayed by my side when the shadows were longest. When nobody else knew how to comfort me, your presence alone was enough. You are not just a person in my life; you are a sanctuary. People as beautifully genuine as you simply do not happen twice.
+                </p>
+            </div>
+        </section>
+
+        <section id="reasons" class="scene hidden">
+            <h2 class="fade-in">Why You Mean Everything</h2>
+            <div class="card-grid" id="reasons-grid">
+                </div>
+        </section>
+
+        <section id="bunny-garden" class="scene hidden">
+            <h2 class="fade-in">A Garden Just For You</h2>
+            <p class="subtitle fade-in">Tap the little ones to say hello.</p>
+            <div class="garden-container" id="garden-container">
+                </div>
+        </section>
+
+        <section id="memory-sky" class="scene dark-scene hidden">
+            <h2 class="fade-in text-light">A Sky Full of Gratitude</h2>
+            <p class="subtitle fade-in text-light">Hover over the stars to read my thoughts.</p>
+            <div class="sky-container" id="star-container">
+                </div>
+        </section>
+
+        <section id="the-book-section" class="scene hidden">
+            <h2 class="fade-in">Pages of Us</h2>
+            <div class="book-container fade-in">
+                <div class="book" id="memory-book">
+                    </div>
+                <div class="book-controls">
+                    <button id="prev-page" class="luxury-btn small">Previous Page</button>
+                    <button id="next-page" class="luxury-btn small">Next Page</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="promise" class="scene hidden">
+            <h2 class="fade-in">My Promises to You</h2>
+            <div class="promise-container" id="promise-grid">
+                </div>
+        </section>
+
+        <section id="constellation" class="scene dark-scene hidden">
+            <h2 class="fade-in text-light">Written in the Stars</h2>
+            <div class="constellation-wrapper">
+                <canvas id="constellation-canvas" width="600" height="400"></canvas>
+            </div>
+            <p class="constellation-msg text-light fade-in delay-2" id="constellation-text">You'll always be one of my favorite people.</p>
+        </section>
+
+        <section id="little-things" class="scene hidden">
+            <h2 class="fade-in">The Little Things</h2>
+            <p class="subtitle fade-in">Tap the objects.</p>
+            <div class="objects-container" id="objects-grid">
+                </div>
+        </section>
+
+        <section id="infinite-hearts" class="scene hidden">
+            <div class="visual-ambience" id="ambience-container">
+                <h2 class="fade-in floating-text">Peace & Love</h2>
+                </div>
+        </section>
+
+        <section id="final-letter" class="scene dark-scene hidden">
+            <div class="final-moon fade-in"></div>
+            <svg class="final-bunny fade-in delay-1" viewBox="0 0 100 100">
+                 <path d="M40,80 Q40,60 30,50 Q20,30 35,20 Q45,35 50,40 Q55,35 65,20 Q80,30 70,50 Q60,60 60,80 Z" fill="rgba(255,255,255,0.9)"/>
+            </svg>
+            <div class="letter-paper fade-in delay-2">
+                <p class="handwritten">My dearest Jacqueline,</p>
+                <p class="handwritten">
+                    As this journey comes to a close, I want you to know that every star, every petal, and every word here was meant to reflect the warmth you bring into my life. I want to thank you for every little thing you have done—for the quiet moments of understanding, the gentle reassurances, and the strength you shared when I had none left.
+                </p>
+                <p class="handwritten">
+                    Genuine people are incredibly rare, and finding a heart as pure as yours is a once-in-a-lifetime blessing. No matter where life takes us, the paths we walk, or the time that passes, you will always be remembered with the deepest gratitude and the softest warmth.
+                </p>
+                <p class="handwritten highlight-text">
+                    For all the kindness you gave me...<br>
+                    Thank you, Jacqueline.<br>
+                    You'll always be someone special.
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
